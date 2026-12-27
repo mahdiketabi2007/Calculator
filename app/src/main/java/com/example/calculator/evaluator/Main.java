@@ -1,3 +1,5 @@
+package com.example.calculator.evaluator;
+
 import java.util.Scanner;
 
 public class Main {

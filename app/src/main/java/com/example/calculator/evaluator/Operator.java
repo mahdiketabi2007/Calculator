@@ -1,3 +1,5 @@
+package com.example.calculator.evaluator;
+
 public class Operator {
     public static boolean isOperator(String s) {
         if (s.equals("*") || s.equals("/") || s.equals("-") || s.equals("+") || s.equals("^"))
