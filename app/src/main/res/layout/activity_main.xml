@@ -6,7 +6,7 @@
     android:id="@+id/calculatorScrollView"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F6FC"
+    android:background="#F4F3FA"
     android:clipToPadding="false"
     android:fillViewport="true"
     android:layoutDirection="ltr"
@@ -20,23 +20,22 @@
         android:paddingStart="18dp"
         android:paddingTop="12dp"
         android:paddingEnd="18dp"
-        android:paddingBottom="28dp">
+        android:paddingBottom="30dp">
 
-        <!-- Decorative calculator hero -->
+        <!-- HEADER -->
         <FrameLayout
             android:layout_width="match_parent"
-            android:layout_height="122dp"
-            android:layout_marginBottom="1dp">
+            android:layout_height="116dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="top|start"
-                android:layout_marginStart="42dp"
-                android:layout_marginTop="20dp"
+                android:layout_marginStart="35dp"
+                android:layout_marginTop="15dp"
                 android:rotation="-12"
                 android:text="+"
-                android:textColor="#7358E8"
+                android:textColor="#9B85F0"
                 android:textSize="35sp"
                 android:textStyle="bold"/>
 
@@ -44,11 +43,11 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="top|end"
-                android:layout_marginTop="18dp"
-                android:layout_marginEnd="70dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="65dp"
                 android:rotation="12"
                 android:text="÷"
-                android:textColor="#9A83F2"
+                android:textColor="#B6A6F5"
                 android:textSize="28sp"
                 android:textStyle="bold"/>
 
@@ -56,10 +55,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="bottom|start"
-                android:layout_marginStart="28dp"
-                android:layout_marginBottom="8dp"
+                android:layout_marginStart="30dp"
+                android:layout_marginBottom="5dp"
                 android:text="÷"
-                android:textColor="#9A83F2"
+                android:textColor="#B6A6F5"
                 android:textSize="25sp"
                 android:textStyle="bold"/>
 
@@ -67,51 +66,38 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_gravity="bottom|end"
-                android:layout_marginEnd="42dp"
-                android:layout_marginBottom="7dp"
+                android:layout_marginEnd="35dp"
+                android:layout_marginBottom="5dp"
                 android:text="×"
-                android:textColor="#7358E8"
+                android:textColor="#9B85F0"
                 android:textSize="33sp"
                 android:textStyle="bold"/>
 
-            <!-- Calculator icon -->
             <com.google.android.material.card.MaterialCardView
-                android:layout_width="80dp"
-                android:layout_height="82dp"
+                android:layout_width="78dp"
+                android:layout_height="80dp"
                 android:layout_gravity="center"
-                android:rotation="7"
-                app:cardBackgroundColor="#352A78"
+                android:rotation="5"
+                app:cardBackgroundColor="#35266F"
                 app:cardCornerRadius="24dp"
                 app:cardElevation="8dp"
-                app:strokeColor="#A99AF8"
+                app:strokeColor="#A997F3"
                 app:strokeWidth="2dp">
 
-                <com.google.android.material.card.MaterialCardView
+                <TextView
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:layout_margin="5dp"
-                    android:rotation="-7"
-                    app:cardBackgroundColor="#252052"
-                    app:cardCornerRadius="19dp"
-                    app:cardElevation="0dp"
-                    app:strokeColor="#6658C9"
-                    app:strokeWidth="1dp">
+                    android:fontFamily="sans-serif-medium"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="+ −&#10;× ÷"
+                    android:textColor="#FFFFFF"
+                    android:textSize="23sp"
+                    android:textStyle="bold"/>
 
-                    <TextView
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:fontFamily="sans-serif-medium"
-                        android:gravity="center"
-                        android:includeFontPadding="false"
-                        android:text="+ −&#10;× ÷"
-                        android:textColor="#FFFFFF"
-                        android:textSize="23sp"
-                        android:textStyle="bold"/>
-
-                </com.google.android.material.card.MaterialCardView>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- History shortcut -->
+            <!-- HISTORY -->
             <com.google.android.material.card.MaterialCardView
                 android:id="@+id/btnHistory"
                 android:layout_width="48dp"
@@ -124,24 +110,25 @@
                 android:focusable="true"
                 app:cardBackgroundColor="#FFFFFF"
                 app:cardCornerRadius="24dp"
-                app:cardElevation="3dp"
-                app:rippleColor="#EAE6FF"
-                app:strokeColor="#E3E5F0"
+                app:cardElevation="4dp"
+                app:rippleColor="#EAE4FF"
+                app:strokeColor="#E6E0F5"
                 app:strokeWidth="1dp">
 
                 <ImageView
                     android:layout_width="24dp"
                     android:layout_height="24dp"
                     android:layout_gravity="center"
-                    android:src="@drawable/ic_history"
-                    android:tint="#7055E8"
+                    android:contentDescription="History"
                     android:scaleType="fitCenter"
-                    android:contentDescription="History"/>
+                    android:src="@drawable/ic_history"
+                    android:tint="#7050D9"/>
 
             </com.google.android.material.card.MaterialCardView>
+
         </FrameLayout>
 
-        <!-- App title -->
+        <!-- TITLE -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -154,7 +141,7 @@
                 android:fontFamily="sans-serif-black"
                 android:letterSpacing="-0.025"
                 android:text="Math "
-                android:textColor="#202541"
+                android:textColor="#24213D"
                 android:textSize="30sp"
                 android:textStyle="bold"/>
 
@@ -164,7 +151,7 @@
                 android:fontFamily="sans-serif-black"
                 android:letterSpacing="-0.025"
                 android:text="Calculator"
-                android:textColor="#7055E8"
+                android:textColor="#7651DE"
                 android:textSize="30sp"
                 android:textStyle="bold"/>
 
@@ -174,14 +161,14 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
-            android:layout_marginBottom="18dp"
+            android:layout_marginBottom="20dp"
             android:gravity="center"
             android:orientation="horizontal">
 
             <View
-                android:layout_width="38dp"
+                android:layout_width="32dp"
                 android:layout_height="2dp"
-                android:background="#8875EC"/>
+                android:background="#A18CEB"/>
 
             <TextView
                 android:layout_width="wrap_content"
@@ -190,32 +177,32 @@
                 android:layout_marginEnd="11dp"
                 android:fontFamily="sans-serif-medium"
                 android:text="Expression Calculator"
-                android:textColor="#68718B"
+                android:textColor="#85819B"
                 android:textSize="12sp"/>
 
             <View
-                android:layout_width="38dp"
+                android:layout_width="32dp"
                 android:layout_height="2dp"
-                android:background="#8875EC"/>
+                android:background="#A18CEB"/>
 
         </LinearLayout>
 
-        <!-- 01 / Expression notation -->
+        <!-- 01 EXPRESSION TYPE -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="14dp"
             app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="23dp"
-            app:cardElevation="2dp"
-            app:strokeColor="#E5E7F1"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#EAE6F4"
             app:strokeWidth="1dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="17dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -224,43 +211,45 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="31dp"
-                        android:layout_height="31dp"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
                         android:fontFamily="sans-serif-bold"
                         android:gravity="center"
                         android:text="01"
-                        android:textColor="#6550C9"
-                        android:textSize="10sp">
+                        android:textColor="#7050D3"
+                        android:textSize="11sp">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#EFEDFF"/>
+                                <solid android:color="#F0EBFF"/>
                                 <corners android:radius="10dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="10dp"
+                        android:layout_marginStart="11dp"
                         android:layout_weight="1"
                         android:orientation="vertical">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="sans-serif-medium"
+                            android:fontFamily="sans-serif-bold"
                             android:text="Expression Type"
-                            android:textColor="#242640"
+                            android:textColor="#292541"
                             android:textSize="15sp"
                             android:textStyle="bold"/>
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="2dp"
+                            android:layout_marginTop="3dp"
                             android:text="Choose how your expression is written"
-                            android:textColor="#7B849B"
+                            android:textColor="#89859D"
                             android:textSize="10sp"/>
 
                     </LinearLayout>
@@ -268,31 +257,32 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:paddingStart="9dp"
-                        android:paddingTop="5dp"
-                        android:paddingEnd="9dp"
-                        android:paddingBottom="5dp"
+                        android:paddingStart="10dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="6dp"
                         android:text="3 MODES"
-                        android:textColor="#6550C9"
-                        android:textSize="8sp"
+                        android:textColor="#7554D4"
+                        android:textSize="9sp"
                         android:textStyle="bold">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#F3F4FB"/>
-                                <corners android:radius="10dp"/>
+                                <solid android:color="#F2EEFF"/>
+                                <corners android:radius="8dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                 </LinearLayout>
 
-                <!-- app:innerCornerSize needs Material Components 1.13.0 or newer -->
                 <com.google.android.material.button.MaterialButtonToggleGroup
                     android:id="@+id/expressionTypeGroup"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="14dp"
-                    android:spacing="4dp"
+                    android:layout_marginTop="17dp"
+                    android:spacing="5dp"
                     app:checkedButton="@id/btnInfix"
                     app:selectionRequired="true"
                     app:singleSelection="true">
@@ -300,9 +290,9 @@
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnInfix"
                         android:layout_width="0dp"
-                        android:layout_height="47dp"
+                        android:layout_height="49dp"
                         android:layout_weight="1"
-                        android:fontFamily="sans-serif-medium"
+                        android:fontFamily="sans-serif-bold"
                         android:gravity="center"
                         android:includeFontPadding="false"
                         android:insetLeft="0dp"
@@ -312,22 +302,21 @@
                         android:minWidth="0dp"
                         android:minHeight="0dp"
                         android:padding="0dp"
-                        android:singleLine="true"
                         android:text="Infix"
                         android:textAllCaps="false"
                         android:textColor="#FFFFFF"
-                        android:textSize="11sp"
+                        android:textSize="12sp"
                         android:textStyle="bold"
-                        app:backgroundTint="#713CE2"
+                        app:backgroundTint="#7650DE"
                         app:cornerRadius="15dp"
-                        app:strokeColor="#713CE2"
+                        app:strokeColor="#EAE5F5"
                         app:strokeWidth="1dp"/>
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnPrefix"
                         android:layout_width="0dp"
-                        android:layout_height="47dp"
-                        android:layout_marginStart="4dp"
+                        android:layout_height="49dp"
+                        android:layout_marginStart="5dp"
                         android:layout_weight="1"
                         android:fontFamily="sans-serif-medium"
                         android:gravity="center"
@@ -339,21 +328,20 @@
                         android:minWidth="0dp"
                         android:minHeight="0dp"
                         android:padding="0dp"
-                        android:singleLine="true"
                         android:text="Prefix"
                         android:textAllCaps="false"
-                        android:textColor="#574A70"
-                        android:textSize="11sp"
-                        app:backgroundTint="#F7F4FC"
+                        android:textColor="#625B79"
+                        android:textSize="12sp"
+                        app:backgroundTint="#F5F2FC"
                         app:cornerRadius="15dp"
-                        app:strokeColor="#E8E0F2"
+                        app:strokeColor="#EAE5F5"
                         app:strokeWidth="1dp"/>
 
                     <com.google.android.material.button.MaterialButton
                         android:id="@+id/btnPostfix"
                         android:layout_width="0dp"
-                        android:layout_height="47dp"
-                        android:layout_marginStart="4dp"
+                        android:layout_height="49dp"
+                        android:layout_marginStart="5dp"
                         android:layout_weight="1"
                         android:fontFamily="sans-serif-medium"
                         android:gravity="center"
@@ -365,36 +353,36 @@
                         android:minWidth="0dp"
                         android:minHeight="0dp"
                         android:padding="0dp"
-                        android:singleLine="true"
                         android:text="Postfix"
                         android:textAllCaps="false"
-                        android:textColor="#574A70"
-                        android:textSize="11sp"
-                        app:backgroundTint="#F7F4FC"
+                        android:textColor="#625B79"
+                        android:textSize="12sp"
+                        app:backgroundTint="#F5F2FC"
                         app:cornerRadius="15dp"
-                        app:strokeColor="#E8E0F2"
+                        app:strokeColor="#EAE5F5"
                         app:strokeWidth="1dp"/>
 
                 </com.google.android.material.button.MaterialButtonToggleGroup>
+
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- 02 / Expression input -->
+        <!-- 02 EXPRESSION INPUT -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="14dp"
             app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="23dp"
-            app:cardElevation="2dp"
-            app:strokeColor="#E5E7F1"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#EAE6F4"
             app:strokeWidth="1dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="17dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -403,43 +391,45 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="31dp"
-                        android:layout_height="31dp"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
                         android:fontFamily="sans-serif-bold"
                         android:gravity="center"
                         android:text="02"
-                        android:textColor="#258F87"
-                        android:textSize="10sp">
+                        android:textColor="#238E86"
+                        android:textSize="11sp">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#EAF5F4"/>
+                                <solid android:color="#EAF8F5"/>
                                 <corners android:radius="10dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                     <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginStart="10dp"
+                        android:layout_marginStart="11dp"
                         android:layout_weight="1"
                         android:orientation="vertical">
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="sans-serif-medium"
+                            android:fontFamily="sans-serif-bold"
                             android:text="Your Expression"
-                            android:textColor="#242640"
+                            android:textColor="#292541"
                             android:textSize="15sp"
                             android:textStyle="bold"/>
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="2dp"
-                            android:text="Type using your phone keyboard"
-                            android:textColor="#7B849B"
+                            android:layout_marginTop="3dp"
+                            android:text="Enter a mathematical expression"
+                            android:textColor="#89859D"
                             android:textSize="10sp"/>
 
                     </LinearLayout>
@@ -447,20 +437,22 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:paddingStart="9dp"
-                        android:paddingTop="5dp"
-                        android:paddingEnd="9dp"
-                        android:paddingBottom="5dp"
+                        android:paddingStart="11dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="11dp"
+                        android:paddingBottom="6dp"
                         android:text="INPUT"
-                        android:textColor="#258F87"
-                        android:textSize="8sp"
+                        android:textColor="#258E85"
+                        android:textSize="9sp"
                         android:textStyle="bold">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#EAF5F4"/>
-                                <corners android:radius="10dp"/>
+                                <solid android:color="#EAF8F5"/>
+                                <corners android:radius="8dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                 </LinearLayout>
@@ -470,17 +462,17 @@
                     style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="13dp"
-                    app:boxBackgroundColor="#FBFCFF"
+                    android:layout_marginTop="16dp"
+                    app:boxBackgroundColor="#FAF9FE"
                     app:boxCornerRadiusBottomEnd="17dp"
                     app:boxCornerRadiusBottomStart="17dp"
                     app:boxCornerRadiusTopEnd="17dp"
                     app:boxCornerRadiusTopStart="17dp"
-                    app:boxStrokeColor="#9B8AE8"
+                    app:boxStrokeColor="#A38CEB"
                     app:boxStrokeWidth="1dp"
                     app:boxStrokeWidthFocused="2dp"
                     app:endIconMode="clear_text"
-                    app:endIconTint="#7055E8"
+                    app:endIconTint="#7650DE"
                     app:hintEnabled="false">
 
                     <com.google.android.material.textfield.TextInputEditText
@@ -492,13 +484,13 @@
                         android:hint="Example: (A + 12) * B"
                         android:imeOptions="actionDone"
                         android:inputType="textNoSuggestions|textMultiLine"
-                        android:minHeight="68dp"
-                        android:paddingStart="14dp"
-                        android:paddingTop="14dp"
-                        android:paddingEnd="14dp"
-                        android:paddingBottom="14dp"
-                        android:textColor="#252A48"
-                        android:textColorHint="#8991A8"
+                        android:minHeight="72dp"
+                        android:paddingStart="15dp"
+                        android:paddingTop="16dp"
+                        android:paddingEnd="15dp"
+                        android:paddingBottom="16dp"
+                        android:textColor="#292541"
+                        android:textColorHint="#A29DB2"
                         android:textDirection="ltr"
                         android:textSize="15sp"/>
 
@@ -507,24 +499,27 @@
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
+                    android:layout_marginTop="12dp"
                     android:gravity="center_vertical"
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="22dp"
-                        android:layout_height="22dp"
-                        android:fontFamily="sans-serif-medium"
+                        android:layout_width="23dp"
+                        android:layout_height="23dp"
+                        android:fontFamily="sans-serif-bold"
                         android:gravity="center"
                         android:text="i"
-                        android:textColor="#6550C9"
+                        android:textColor="#7650D9"
                         android:textSize="12sp"
                         android:textStyle="bold">
+
                         <aapt:attr name="android:background">
-                            <shape android:shape="oval">
-                                <solid android:color="#EFEDFF"/>
+                            <shape android:shape="rectangle">
+                                <solid android:color="#F0EBFF"/>
+                                <corners android:radius="7dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                     <TextView
@@ -533,29 +528,30 @@
                         android:layout_marginStart="9dp"
                         android:layout_weight="1"
                         android:text="Use numbers, variables, operators and parentheses."
-                        android:textColor="#747D95"
+                        android:textColor="#858098"
                         android:textSize="10sp"/>
 
                 </LinearLayout>
+
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- 03 / Dynamic variable values -->
+        <!-- 03 VARIABLE VALUES -->
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="14dp"
+            android:layout_marginBottom="16dp"
             app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="23dp"
-            app:cardElevation="2dp"
-            app:strokeColor="#E5E7F1"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#EAE6F4"
             app:strokeWidth="1dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="17dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -564,19 +560,347 @@
                     android:orientation="horizontal">
 
                     <TextView
-                        android:layout_width="31dp"
-                        android:layout_height="31dp"
+                        android:layout_width="36dp"
+                        android:layout_height="36dp"
                         android:fontFamily="sans-serif-bold"
                         android:gravity="center"
                         android:text="03"
-                        android:textColor="#7654B8"
-                        android:textSize="10sp">
+                        android:textColor="#7650D3"
+                        android:textSize="11sp">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#F1EEFA"/>
+                                <solid android:color="#F1EDFF"/>
                                 <corners android:radius="10dp"/>
                             </shape>
                         </aapt:attr>
+
+                    </TextView>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="11dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-bold"
+                            android:text="Variable Values"
+                            android:textColor="#292541"
+                            android:textSize="15sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:text="Set values for detected variables"
+                            android:textColor="#89859D"
+                            android:textSize="10sp"/>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvVariableCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="11dp"
+                        android:paddingTop="7dp"
+                        android:paddingEnd="11dp"
+                        android:paddingBottom="7dp"
+                        android:text="0 variables"
+                        android:textColor="#7050D3"
+                        android:textSize="10sp"
+                        android:textStyle="bold">
+
+                        <aapt:attr name="android:background">
+                            <shape android:shape="rectangle">
+                                <solid android:color="#F1EDFF"/>
+                                <corners android:radius="8dp"/>
+                            </shape>
+                        </aapt:attr>
+
+                    </TextView>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="15dp"
+                    android:background="#F0EDF6"/>
+
+                <TextView
+                    android:id="@+id/tvVariableHint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="Enter an expression to automatically create an input for each variable."
+                    android:textColor="#858098"
+                    android:textSize="10sp"/>
+
+                <!-- Java dynamically adds variable input rows here -->
+                <LinearLayout
+                    android:id="@+id/variablesContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="13dp"
+                    android:orientation="vertical"/>
+
+                <TextView
+                    android:id="@+id/tvNoVariables"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="11dp"
+                    android:gravity="center"
+                    android:padding="17dp"
+                    android:text="No variables detected yet."
+                    android:textColor="#89849D"
+                    android:textSize="11sp">
+
+                    <aapt:attr name="android:background">
+                        <shape android:shape="rectangle">
+                            <solid android:color="#F8F7FC"/>
+                            <stroke
+                                android:width="1dp"
+                                android:color="#ECE8F5"/>
+                            <corners android:radius="16dp"/>
+                        </shape>
+                    </aapt:attr>
+
+                </TextView>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- CALCULATE BUTTON -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="62dp"
+            android:layout_marginStart="2dp"
+            android:layout_marginEnd="2dp"
+            android:layout_marginBottom="17dp"
+            android:fontFamily="sans-serif-black"
+            android:insetLeft="0dp"
+            android:insetRight="0dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:minHeight="0dp"
+            android:text="Calculate Expression   →"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="#7650DE"
+            app:cornerRadius="20dp"
+            app:elevation="6dp"
+            app:rippleColor="#D8CCFF"
+            app:strokeColor="#8B6DEB"
+            app:strokeWidth="1dp"/>
+
+        <!-- RESULT CARD -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/resultCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#6843C9"
+            app:cardCornerRadius="27dp"
+            app:cardElevation="7dp"
+            app:strokeColor="#9B82EA"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:id="@+id/resultBackground"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="19dp">
+
+                <aapt:attr name="android:background">
+                    <shape android:shape="rectangle">
+                        <gradient
+                            android:angle="0"
+                            android:startColor="#49309F"
+                            android:centerColor="#6845C9"
+                            android:endColor="#8965E8"
+                            android:type="linear"/>
+                        <corners android:radius="25dp"/>
+                    </shape>
+                </aapt:attr>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/resultIconContainer"
+                        android:layout_width="51dp"
+                        android:layout_height="51dp"
+                        android:layout_marginEnd="12dp"
+                        app:cardBackgroundColor="#FFFFFF"
+                        app:cardCornerRadius="17dp"
+                        app:cardElevation="2dp"
+                        app:strokeWidth="1dp">
+
+                        <TextView
+                            android:id="@+id/tvResultIcon"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:fontFamily="sans-serif-bold"
+                            android:gravity="center"
+                            android:includeFontPadding="false"
+                            android:text="ƒx"
+                            android:textColor="#6946C8"
+                            android:textSize="21sp"
+                            android:textStyle="bold"
+                            />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-bold"
+                            android:letterSpacing="0.13"
+                            android:text="CALCULATION OUTPUT"
+                            android:textColor="#DCD2FF"
+                            android:textSize="9sp"
+                            android:textStyle="bold"/>
+
+                        <TextView
+                            android:id="@+id/tvResultStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:text="Ready to calculate"
+                            android:textColor="#FFFFFF"
+                            android:textSize="13sp"
+                            android:textStyle="bold"/>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="10dp"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="6dp"
+                        android:text="RESULT"
+                        android:textColor="#FFFFFF"
+                        android:textSize="8sp"
+                        android:textStyle="bold">
+
+                        <aapt:attr name="android:background">
+                            <shape android:shape="rectangle">
+                                <solid android:color="#35FFFFFF"/>
+                                <corners android:radius="8dp"/>
+                            </shape>
+                        </aapt:attr>
+
+                    </TextView>
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="17dp"
+                    android:layout_marginBottom="13dp"
+                    android:background="#55FFFFFF"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:letterSpacing="0.08"
+                    android:text="YOUR ANSWER"
+                    android:textColor="#E3DAFF"
+                    android:textSize="9sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvResultValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:ellipsize="middle"
+                    android:fontFamily="sans-serif-black"
+                    android:maxLines="2"
+                    android:text="—"
+                    android:textColor="#FFFFFF"
+                    android:textDirection="ltr"
+                    android:textSize="38sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:id="@+id/tvResultMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="Your result will appear here after calculation."
+                    android:textColor="#E4DCFF"
+                    android:textSize="11sp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- FULLY PARENTHESIZED INFIX PREVIEW -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/normalizedExpressionCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#EAE6F4"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="17dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:fontFamily="sans-serif-bold"
+                        android:gravity="center"
+                        android:text="fx"
+                        android:textColor="#7650D9"
+                        android:textSize="12sp">
+
+                        <aapt:attr name="android:background">
+                            <shape android:shape="rectangle">
+                                <solid android:color="#F0EBFF"/>
+                                <corners android:radius="8dp"/>
+                            </shape>
+                        </aapt:attr>
+
                     </TextView>
 
                     <LinearLayout
@@ -589,288 +913,99 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:fontFamily="sans-serif-medium"
-                            android:text="Variable Values"
-                            android:textColor="#242640"
-                            android:textSize="15sp"
+                            android:fontFamily="sans-serif-bold"
+                            android:text="Fully Parenthesized Infix"
+                            android:textColor="#302A4B"
+                            android:textSize="13sp"
                             android:textStyle="bold"/>
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:layout_marginTop="2dp"
-                            android:text="Detected automatically from your expression"
-                            android:textColor="#7B849B"
+                            android:layout_marginTop="3dp"
+                            android:text="Expression structure preview"
+                            android:textColor="#918BA5"
                             android:textSize="10sp"/>
 
                     </LinearLayout>
 
                     <TextView
-                        android:id="@+id/tvVariableCount"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:paddingStart="10dp"
+                        android:paddingStart="9dp"
                         android:paddingTop="6dp"
-                        android:paddingEnd="10dp"
+                        android:paddingEnd="9dp"
                         android:paddingBottom="6dp"
-                        android:text="0 variables"
-                        android:textColor="#6550C9"
-                        android:textSize="10sp"
+                        android:text="LIVE"
+                        android:textColor="#6E4BD0"
+                        android:textSize="9sp"
                         android:textStyle="bold">
+
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
-                                <solid android:color="#EFEDFF"/>
+                                <solid android:color="#F0EBFF"/>
+                                <corners android:radius="8dp"/>
+                            </shape>
+                        </aapt:attr>
+
+                    </TextView>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:orientation="vertical"
+                    android:padding="13dp">
+
+                    <aapt:attr name="android:background">
+                        <shape android:shape="rectangle">
+                            <solid android:color="#F8F7FC"/>
+                            <corners android:radius="12dp"/>
+                        </shape>
+                    </aapt:attr>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:letterSpacing="0.06"
+                        android:text="FORMULA"
+                        android:textColor="#9A91B0"
+                        android:textSize="8sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/tvNormalizedExpression"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="monospace"
+                        android:gravity="start|center_vertical"
+                        android:minHeight="48dp"
+                        android:paddingStart="11dp"
+                        android:paddingTop="11dp"
+                        android:paddingEnd="11dp"
+                        android:paddingBottom="11dp"
+                        android:text=""
+                        android:textColor="#49358B"
+                        android:textDirection="ltr"
+                        android:textSize="13sp">
+
+                        <aapt:attr name="android:background">
+                            <shape android:shape="rectangle">
+                                <solid android:color="#FFFFFF"/>
+                                <stroke
+                                    android:width="1dp"
+                                    android:color="#E9E2FA"/>
                                 <corners android:radius="12dp"/>
                             </shape>
                         </aapt:attr>
+
                     </TextView>
 
                 </LinearLayout>
-
-                <TextView
-                    android:id="@+id/tvVariableHint"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:lineSpacingExtra="2dp"
-                    android:text="Enter an expression to automatically create an input for each variable."
-                    android:textColor="#747D95"
-                    android:textSize="10sp"/>
-
-                <LinearLayout
-                    android:id="@+id/variablesContainer"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:orientation="vertical"/>
-
-                <TextView
-                    android:id="@+id/tvNoVariables"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:gravity="center"
-                    android:padding="14dp"
-                    android:text="No variables detected yet."
-                    android:textColor="#858EA7"
-                    android:textSize="11sp">
-                    <aapt:attr name="android:background">
-                        <shape android:shape="rectangle">
-                            <solid android:color="#F7F8FC"/>
-                            <corners android:radius="15dp"/>
-                        </shape>
-                    </aapt:attr>
-                </TextView>
-
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Primary calculate action -->
-        <com.google.android.material.button.MaterialButton
-            android:id="@+id/btnCalculate"
-            android:layout_width="match_parent"
-            android:layout_height="59dp"
-            android:layout_marginStart="2dp"
-            android:layout_marginEnd="2dp"
-            android:layout_marginBottom="14dp"
-            android:fontFamily="sans-serif-black"
-            android:insetLeft="0dp"
-            android:insetRight="0dp"
-            android:insetTop="0dp"
-            android:insetBottom="0dp"
-            android:minHeight="0dp"
-            android:text="Calculate expression"
-            android:textAllCaps="false"
-            android:textColor="#FFFFFF"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            app:backgroundTint="#713CE2"
-            app:cornerRadius="19dp"
-            app:elevation="5dp"
-            app:rippleColor="#C8C0FF"/>
-
-        <!-- Result / error card -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/resultCard"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="13dp"
-            app:cardBackgroundColor="#F0EDFF"
-            app:cardCornerRadius="24dp"
-            app:cardElevation="2dp"
-            app:strokeColor="#DED8F6"
-            app:strokeWidth="1dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:gravity="center_vertical"
-                android:orientation="horizontal"
-                android:padding="17dp">
-
-                <com.google.android.material.card.MaterialCardView
-                    android:id="@+id/resultIconContainer"
-                    android:layout_width="60dp"
-                    android:layout_height="60dp"
-                    android:layout_marginEnd="15dp"
-                    app:cardBackgroundColor="#DDD5FF"
-                    app:cardCornerRadius="30dp"
-                    app:cardElevation="1dp"
-                    app:strokeColor="#CFC5FA"
-                    app:strokeWidth="1dp">
-
-                    <TextView
-                        android:id="@+id/tvResultIcon"
-                        android:layout_width="match_parent"
-                        android:layout_height="match_parent"
-                        android:fontFamily="sans-serif-medium"
-                        android:gravity="center"
-                        android:includeFontPadding="false"
-                        android:text="ƒx"
-                        android:textColor="#6248C8"
-                        android:textSize="23sp"
-                        android:textStyle="bold"/>
-
-                </com.google.android.material.card.MaterialCardView>
-
-                <View
-                    android:layout_width="1dp"
-                    android:layout_height="62dp"
-                    android:layout_marginEnd="14dp"
-                    android:background="#D4CDEF"/>
-
-                <LinearLayout
-                    android:layout_width="0dp"
-                    android:layout_height="wrap_content"
-                    android:layout_weight="1"
-                    android:orientation="vertical">
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:fontFamily="sans-serif-bold"
-                        android:letterSpacing="0.08"
-                        android:text="RESULT"
-                        android:textColor="#7C72A2"
-                        android:textSize="9sp"/>
-
-                    <TextView
-                        android:id="@+id/tvResultStatus"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="3dp"
-                        android:fontFamily="sans-serif-medium"
-                        android:text="Ready to calculate"
-                        android:textColor="#6550C9"
-                        android:textSize="12sp"
-                        android:textStyle="bold"/>
-
-                    <TextView
-                        android:id="@+id/tvResultValue"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="1dp"
-                        android:ellipsize="middle"
-                        android:fontFamily="sans-serif-black"
-                        android:maxLines="2"
-                        android:text="—"
-                        android:textColor="#282447"
-                        android:textDirection="ltr"
-                        android:textSize="33sp"
-                        android:textStyle="bold"/>
-
-                    <TextView
-                        android:id="@+id/tvResultMessage"
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="3dp"
-                        android:lineSpacingExtra="2dp"
-                        android:text="Your result will appear here after calculation."
-                        android:textColor="#747D95"
-                        android:textSize="11sp"/>
-
-                </LinearLayout>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Live fully-parenthesized expression preview -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/normalizedExpressionCard"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginBottom="8dp"
-            app:cardBackgroundColor="#FFFFFF"
-            app:cardCornerRadius="21dp"
-            app:cardElevation="1dp"
-            app:strokeColor="#E5E7F1"
-            app:strokeWidth="1dp">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="15dp">
-
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
-
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:fontFamily="sans-serif-medium"
-                        android:text="Fully Parenthesized Infix"
-                        android:textColor="#514A83"
-                        android:textSize="12sp"
-                        android:textStyle="bold"/>
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:paddingStart="8dp"
-                        android:paddingTop="4dp"
-                        android:paddingEnd="8dp"
-                        android:paddingBottom="4dp"
-                        android:text="LIVE PREVIEW"
-                        android:textColor="#6550C9"
-                        android:textSize="8sp"
-                        android:textStyle="bold">
-                        <aapt:attr name="android:background">
-                            <shape android:shape="rectangle">
-                                <solid android:color="#EEF0FA"/>
-                                <corners android:radius="10dp"/>
-                            </shape>
-                        </aapt:attr>
-                    </TextView>
-
-                </LinearLayout>
-
-                <TextView
-                    android:id="@+id/tvNormalizedExpression"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:fontFamily="monospace"
-                    android:gravity="start|center_vertical"
-                    android:minHeight="44dp"
-                    android:paddingStart="12dp"
-                    android:paddingTop="11dp"
-                    android:paddingEnd="12dp"
-                    android:paddingBottom="11dp"
-                    android:text=""
-                    android:textColor="#302B55"
-                    android:textDirection="ltr"
-                    android:textSize="12sp">
-                    <aapt:attr name="android:background">
-                        <shape android:shape="rectangle">
-                            <solid android:color="#F7F8FC"/>
-                            <corners android:radius="14dp"/>
-                        </shape>
-                    </aapt:attr>
-                </TextView>
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>

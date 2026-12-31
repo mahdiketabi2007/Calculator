@@ -30,7 +30,7 @@ public class InfixEvaluator implements ExpressionEvaluator {
                     continue;
                 }
                 isOperatorLastPushStack = true;
-                if(!number.isEmpty()) {
+                if (number.length() > 0){
                     stackNumber.push(Double.parseDouble(String.valueOf(number)));
                 }
                 number.setLength(0);
@@ -69,7 +69,7 @@ public class InfixEvaluator implements ExpressionEvaluator {
                 isOperatorLastPushStack = true;
 
             }else if (current == ')') {
-                if(!number.isEmpty()) {
+                if (number.length() > 0){
                     stackNumber.push(Double.parseDouble(String.valueOf(number)));
                 }
                 number.setLength(0);
@@ -85,7 +85,7 @@ public class InfixEvaluator implements ExpressionEvaluator {
         if (stackOperator.contains("(")) {
             throw new IllegalArgumentException("Missing )");
         }
-        if (!number.isEmpty())
+        if (number.length() > 0)
             stackNumber.push(Double.parseDouble(String.valueOf(number)));
         while(!stackOperator.empty()){
             checkPriorityOperationAndCalculate(stackNumber, stackOperator);
